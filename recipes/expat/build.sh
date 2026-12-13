@@ -1,7 +1,7 @@
 PKG_CODE="SSTexpat"
-VERSION="2.7.5"
-URL="https://github.com/libexpat/libexpat/releases/download/R_2_7_5/expat-2.7.5.tar.gz"
-SHA256="9931f9860d18e6cf72d183eb8f309bfb96196c00e1d40caa978e95bc9aa978b6"
+VERSION="2.9.0"
+URL="https://github.com/libexpat/libexpat/releases/download/R_2_9_0/expat-2.9.0.tar.gz"
+SHA256="16afbb9cefead2aa278105cf27d9f597bde7fbf3dbb85015857ca7ca6a4e89ba"
 
 build_expat() {
     banner "Building: expat ${VERSION}"
